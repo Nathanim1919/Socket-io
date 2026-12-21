@@ -1,6 +1,7 @@
 # .env
 
 ```
+.env
 ```
 
 # node_modules
@@ -13,4 +14,4 @@ node_modules/
 logs
 
 /tmp
-config.bat
+/.vscode
